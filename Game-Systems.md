@@ -62,8 +62,8 @@ The **secondary game loop** flow chart is presented below.
 | Crouch         | Left Ctrl         | Lower the player's stance       |
 | Sprint         | Left Shift        | Move faster                     |
 | Swap Weapons   | Scroll / 1–3 Keys | Switch between held projectiles |
-| Throw          | Left Mouse Button | Throw the selected weapon       |
-| Pick Up        | Right Mouse Button| Pick up a nearby projectile     |
+| Throw          | R Button | Throw the selected weapon       |
+| Pick Up        | E Button| Pick up a nearby projectile     |
 | Pause          | Esc               | Pause the game.                 |
 
 
